@@ -1,0 +1,7 @@
+Model: TVS Apache RTR 160 4V
+Engine: 159.7cc, single-cylinder, air/oil cooled
+Power: 17.55 PS
+Mileage: 45–50 kmpl
+Price: ₹1.23 lakh (may vary by city)
+Features: LED headlamp, single-channel ABS, sport mode, SmartXonnect Bluetooth (optional)
+Service Interval: Every 3000 km or 3 months

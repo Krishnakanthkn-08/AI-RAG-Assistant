@@ -1,0 +1,7 @@
+Model: TVS Apache RR310
+Engine: 312.2cc, liquid-cooled
+Power: 34 PS
+Mileage: 30–35 kmpl
+Price: ₹2.72 lakh
+Features: Ride modes, TFT screen, Slipper clutch, SmartXonnect
+Service Interval: Every 5000 km or 6 months
